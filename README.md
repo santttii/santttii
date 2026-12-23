@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hola, soy Santiago 👋
 
-<!--
-**santttii/santttii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Licenciado en Gestión de Tecnología de la Información (UADE), de Buenos Aires.
 
-Here are some ideas to get you started:
+## Proyectos destacados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Plataforma de gestión de vendedores de Mercado Libre** (repo privado, para Impulser): [qué hace y tu rol en una línea].
+- **[Palco](https://github.com/santttii/deapps2)**: plataforma de venta de entradas con reventa oficial y entradas nominativas. Proyecto grupal de Desarrollo de Apps 2. Mi parte: [completar].
+- **[repo en el que participaste]**: [qué es y tu parte].
+
+## Tecnologías
+
+**Lenguajes:** Java · TypeScript · JavaScript · Python · PHP · SQL
+**Frontend y backend:** React · Next.js · Jakarta EE · APIs REST · Prisma
+**Datos e infraestructura:** PostgreSQL · SQL Server · Docker · GitHub Actions · Linux
+**Herramientas:** Git · Google Apps Script
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/santiago-loto/)
